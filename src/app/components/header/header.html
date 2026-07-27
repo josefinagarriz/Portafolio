@@ -1,0 +1,21 @@
+<header class="header">
+    <div class="lenguage">
+        <button
+        [class.active]="language.currentLanguage() === 'es'"
+        (click)="changeLanguage('es')">
+        ES
+    </button>
+
+    <button
+        [class.active]="language.currentLanguage() === 'en'"
+        (click)="changeLanguage('en')">
+        EN
+    </button>
+    </div>
+    <nav>
+        <a href="#about">{{t().HEADER.ABOUT}}</a>
+        <a href="#projects">{{t().HEADER.PROJECTS}}</a>
+        <a href="#contact">{{t().HEADER.CONTACT}}</a>
+    </nav>
+</header>
+

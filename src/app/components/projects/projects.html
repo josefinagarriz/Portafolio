@@ -1,0 +1,49 @@
+<section id="projects" class="projects">
+    <div class="projects-head">
+        <h2>{{t().PROJECTS.TITLE}}</h2>
+    </div>
+    <div class="projects-list">
+        @for (project of projects; track project.title)
+        {
+            <article class="project-card">
+                <div class="project-image">
+                    <img 
+                    [src]="project.image"
+                    [alt]="project.title[language.currentLanguage()]">
+                </div>
+                <div class="project-info">
+                    <h3>{{project.title[language.currentLanguage()]}}</h3>
+                    <p>{{project.description[language.currentLanguage()]}}</p>
+                    <div class="project-links">
+                        <a
+                        [href]="project.github"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        GitHub</a>
+                        @if (project.website){
+                            <a
+                            [href]="project.website"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            {{t().PROJECTS.OPEN}}</a>
+                        }
+                        @if (project.download){
+                            <a
+                            [href]="project.download"
+                            download>
+                            {{t().PROJECTS.DOWNLOAD}}</a>
+                        }
+                        @if (project.video){
+                            <a
+                            [href]="project.video"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            {{t().PROJECTS.VIDEO}}</a>
+                        }
+                    </div>
+                </div>
+            </article>
+        }
+    </div>
+</section>
+

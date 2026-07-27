@@ -1,0 +1,72 @@
+
+.contact{
+
+    min-height:50vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#111827;
+
+    color:white;
+
+}
+
+.contact h2{
+        font-size: 2rem;
+        color: #9ca3af;
+        font-weight: 400;
+}
+
+.contact-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.contact-item{
+
+    width:500px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:1.2rem;
+
+}
+
+.contact-item i{
+
+    font-size:2rem;
+
+    color:#3b82f6;
+
+}
+
+.contact-item:hover{
+
+    color:#60a5fa;
+
+    transform:translateX(8px);
+
+    transition:.3s;
+
+}
