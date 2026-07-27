@@ -43,6 +43,17 @@ export class Projects {
       website: '',
       download: 'boton de descarga',
       video: 'link al video'
+    },
+    {
+      title: {es:'proyecto 3',
+              en: 'project 3'},
+      image: 'assets/images/',
+      description: {es: 'Descripción del proyecto, qué problema resuelve, qué hace y cómo fue desarrollado. Tecnologías que uso',
+                    en: 'Project description: what problem it solves, what it does, and how it was developed. Technologies used'},
+      github: 'link al github',
+      website: 'link a la página',
+      download: '',
+      video: ''
     }
   ]
 
