@@ -5,7 +5,7 @@ export const translations = {
     HEADER: {
       ABOUT: 'Sobre mí',
       PROJECTS: 'Proyectos',
-      CONTACT: 'Contacto'
+      CONTACT: 'Contactos'
     },
 
     ABOUT: {
@@ -37,7 +37,7 @@ export const translations = {
     HEADER: {
       ABOUT: 'About',
       PROJECTS: 'Projects',
-      CONTACT: 'Contact'
+      CONTACT: 'Contact me'
     },
 
     ABOUT: {
