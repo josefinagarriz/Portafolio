@@ -70,3 +70,30 @@
     transition:.3s;
 
 }
+
+@media (max-width: 768px) {
+
+    .contact {
+        padding: 60px 20px;
+        box-sizing: border-box;
+    }
+
+    .contact-list {
+        width: 100%;
+        max-width: 450px;
+        margin-top: 40px;
+        gap: 20px;
+    }
+
+    .contact-item {
+        width: 100%;
+        box-sizing: border-box;
+        justify-content: space-between;
+        font-size: 1rem;
+    }
+
+    .contact-item i {
+        font-size: 1.8rem;
+    }
+
+}

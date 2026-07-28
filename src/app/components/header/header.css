@@ -85,3 +85,27 @@ nav a{
 nav a:hover{
     color:#3b82f6;
 }
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .lenguage {
+        order: 1;
+    }
+
+    nav {
+        order: 2;
+        display: flex;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+}
