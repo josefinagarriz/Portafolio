@@ -198,12 +198,15 @@ section{
         gap: 40px;
     }
 
-    .about-info {
+    .about-left {
         width: 100%;
         text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+        padding: 0 20px;
     }
 
-    .about-info p {
+    .about-left p {
         width: 100%;
         max-width: 500px;
         margin: 20px auto;
@@ -211,14 +214,17 @@ section{
     }
 
     .skills {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
         width: 100%;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 15px;
     }
 
     .skill-card {
         width: 100%;
         min-width: 0;
+        height: 140px;
+        padding: 10px;
     }
 
 }
