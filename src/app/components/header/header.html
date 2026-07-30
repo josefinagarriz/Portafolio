@@ -4,13 +4,13 @@
         [class.active]="language.currentLanguage() === 'es'"
         (click)="changeLanguage('es')">
         ES
-    </button>
+        </button>
 
-    <button
+        <button
         [class.active]="language.currentLanguage() === 'en'"
         (click)="changeLanguage('en')">
         EN
-    </button>
+        </button>
     </div>
     <nav>
         <a href="#about">{{t().HEADER.ABOUT}}</a>
