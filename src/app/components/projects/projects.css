@@ -7,7 +7,7 @@ section{
 .projects {
     min-height: 100vh;
     padding: 100px 8%;
-    background: #111827;
+    background: #1e4637;
     color: white;
 }
 
@@ -39,10 +39,10 @@ section{
 
     box-sizing: border-box;
 
-    border: 1px solid #374151;
+    border: 1px solid #3e9273;
     border-radius: 20px;
 
-    background: #151e2e;
+    background: #235241;
 
     gap: 50px;
 
@@ -94,7 +94,7 @@ section{
 
     border-radius: 8px;
 
-    background: #2563eb;
+    background: #19ca89;
     color: white;
 
     text-decoration: none;
@@ -103,7 +103,7 @@ section{
 }
 
 .project-links a:hover {
-    background: #3b82f6;
+    background: #19ca89;
     transform: translateY(-2px);
 }
 

@@ -28,9 +28,9 @@
 .lenguage{
     display:flex;
     gap:10px;
-    background:#1e293b;
+    background:#1e4637;
 
-    border:1px solid #334155;
+    border:1px solid #3e9273;
 
     border-radius:10px;
 
@@ -59,13 +59,13 @@
 
 .lenguage button:hover{
 
-    background:#334155;
+    background:#1e4637;
 
 }
 
 .lenguage button.active{
 
-    background:#3b82f6;
+    background:#19ca89;
 
     color:white;
 
@@ -83,7 +83,7 @@ nav a{
 }
 
 nav a:hover{
-    color:#3b82f6;
+    color:#19ca89;
 }
 
 @media (max-width: 768px) {
@@ -113,17 +113,17 @@ nav a:hover{
   font-size: 16px;
   font-weight: bold;
   cursor: pointer;
-  background-color: #1f2937;
+  background-color: #1e4637;
   color: white;
 }
 
 .lenguage button.active {
-  background-color: #3b82f6;
+  background-color: #19ca89;
   color: white;
 }
 
 .lenguage button:hover {
-  background-color: #2563eb;
+  background-color: #19ca89;
 }
 
     nav {
